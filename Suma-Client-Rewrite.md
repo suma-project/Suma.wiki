@@ -1,5 +1,0 @@
-## Requirements
-
-## Wishlist
-
-## Ideas
