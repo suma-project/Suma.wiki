@@ -3,7 +3,7 @@
 * cross-browser support for data store
 * automated testing
 * responsive interface (smartphone -> desktop)
-* ability in multiple tabs
+* ability to collect data in multiple tabs
 * offline storage/sync
 * undo count
 * abandon counts
