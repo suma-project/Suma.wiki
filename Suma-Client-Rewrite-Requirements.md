@@ -1,9 +1,12 @@
 # Requirements
 
+## New
 * cross-browser support for data store
 * automated testing
 * responsive interface (smartphone -> desktop)
 * ability to collect data in multiple tabs
+
+## Existing
 * offline storage/sync
 * undo count
 * abandon counts
