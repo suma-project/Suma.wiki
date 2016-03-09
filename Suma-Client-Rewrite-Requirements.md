@@ -7,6 +7,7 @@
 * ability to collect data in multiple tabs
 
 ## Existing
+* big button (performant!)
 * offline storage/sync
 * undo count
 * abandon counts
