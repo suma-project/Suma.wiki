@@ -1,5 +1,5 @@
 # Ideas
-* recount last count
+* recount last count (need user story for this)
 * native app
 * multicounts
 * retroactive data entry
